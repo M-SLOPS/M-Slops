@@ -4,9 +4,21 @@ nav {border:;
     color: black;
     font-family: 'Courier New', Courier, monospace;
     background-color: rgba(151, 175, 208, 0.083);
-    width:400px;
+    max-width:400px;
     position: relative;
     margin:0 auto;}
 
 }
-
+.bold{
+    font-weight: bold;
+}
+.red{
+    color: red;
+}
+img
+{
+    max-width: 500px;
+    height: auto;
+    position: relative;
+    margin: 0 auto;
+}

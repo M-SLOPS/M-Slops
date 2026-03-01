@@ -1,0 +1,12 @@
+* {border: red 1px solid}
+* {box-sizing: border-box;}
+nav {border:;
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgba(151, 175, 208, 0.083);
+    width:400px;
+    position: relative;
+    margin:0 auto;}
+
+}
+

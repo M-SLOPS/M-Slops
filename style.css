@@ -3,7 +3,7 @@ header{background-color: rgb(235, 135, 197);
     border: 1px solid black;
     text-align: center;
     color: black;
-    font-family:'Courier New', Courier, monospace;
+    font-family: 'brush script mt', cursive;
  
     position: relative;
     margin:0 auto;}
@@ -46,7 +46,7 @@ nav {display: block;
     display: block;
 }
 
-.image-row figcaption {
+.image-row .figcaption {
     margin-top: 8px;
     font-size: 20px;
     text-align: center;

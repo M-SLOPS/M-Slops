@@ -1,6 +1,9 @@
 * {border: red 1px solid}
 * {box-sizing: border-box;}
-nav {border:;
+nav {display: flex;
+    border: 1px solid black;
+
+    
     color: black;
     font-family: 'Courier New', Courier, monospace;
     background-color: rgba(151, 175, 208, 0.083);
@@ -17,8 +20,11 @@ nav {border:;
 }
 img
 {
-    max-width: 500px;
+    display: block;
+    
+    max-width: 300px;
     height: auto;
     position: relative;
     margin: 0 auto;
+    text-align: center;
 }

@@ -1,4 +1,4 @@
-* {border: red 1px solid}
+<!* {border: red 1px solid}>
 * {box-sizing: border-box;}
 nav {display: flex;
     border: 1px solid black;
@@ -18,13 +18,34 @@ nav {display: flex;
 .red{
     color: red;
 }
-img
-{
+
+.flex {
+    display: flex;
+    height: auto;
+    position: relative;
+    margin: 0 auto;
+    text-align:center
+}
+#figure1 #figure2 #figure3 #figure4 {
     display: block;
-    
     max-width: 300px;
     height: auto;
     position: relative;
     margin: 0 auto;
+    padding: 10px;
+    text-align: center;
+}
+img
+{
+    display: flex;
+    
+    max-width: 250px;
+    height: auto;
+    position: relative;
+    margin: 0 auto;
+    padding: 10px;
+    text-align: center;
+}
+.center{
     text-align: center;
 }

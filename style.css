@@ -1,9 +1,17 @@
 <!* {border: red 1px solid}>
 * {box-sizing: border-box;}
-nav {display: flex;
+header{background-color: skyblue;
+    border: 1px solid black;
+    text-align: center;
+    color: black;New',
+    font-family:brush-script-std, cursive;
+ 
+    position: relative;
+    margin:0 auto;}
+nav {display: block;
     border: 1px solid black;
 
-    
+    text-align: center;
     color: black;
     font-family: 'Courier New', Courier, monospace;
     background-color: rgba(151, 175, 208, 0.083);
@@ -18,32 +26,36 @@ nav {display: flex;
 .red{
     color: red;
 }
+.image-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;          /* Allows stacking on small screens */
+    gap: 20px;
+    max-width: 100%;
+    margin: 0 auto;
+}
 
-.flex {
-    display: flex;
-    height: auto;
-    position: relative;
-    margin: 0 auto;
-    text-align:center
-}
-#figure1 #figure2 #figure3 #figure4 {
-    display: block;
-    max-width: 300px;
-    height: auto;
-    position: relative;
-    margin: 0 auto;
-    padding: 10px;
+.image-row figure {
+    margin: 0;
     text-align: center;
+    max-width: 300px;         /* Controls image size on large screens */
 }
-img
-{
-    display: flex;
-    
-    max-width: 250px;
+
+.image-row img {
+    width: 100%;              /* Makes image responsive */
     height: auto;
-    position: relative;
-    margin: 0 auto;
-    padding: 10px;
+    display: block;
+}
+
+.image-row figcaption {
+    margin-top: 8px;
+    font-size: 16px;
+}
+.video {
+    display: flex;
+    justify-content: center;
+    max-width: 100%;
+    margin: 20px auto;
     text-align: center;
 }
 .center{

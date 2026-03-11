@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head   >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark's page</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <h1 class="bold center">Mark's page</h1>
+        <hr>
+        </header>
+    <h2 class="center bold">Hello world</h2>
+
+    <nav>
+        <button><a href="home.html">Home</a></button>
+        <button><a href="index.html">Login</a></button>
+        <button><a href="about.html">About</a></button>
+        <button><a href="contact.html">Contact</a></button>
+        <hr>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <p class="center">Welcome to Mark's page! This is the home page where you can find the latest updates and news about Mark.</p>
+        
+        <div class="image-row">
+
+             <figure>
+                <img src="./Images/poppy-running.jpeg" alt="Image 1">
+                <figcaption>Half-Marathon training</figcaption>
+             </figure>
+
+            <figure>
+                 <img src="./Images/Mark-in-mountains.JPG" alt="Image 2">
+                <figcaption>In the mountains</figcaption>
+            </figure>
+
+            <figure>
+                <img src="./Images/Juno-with-tiger.jpeg" alt="Image 3">
+                <figcaption>Juno</figcaption>
+            </figure>
+
+        </div> 
+        
+        <div class="Video">
+            <video class="video"src="./Videos/Poppy_leaving_Mark_behind.mp4" controls></video>
+            <p class="center">Poppy leaving Mark behind</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2024 Mark's page. All rights reserved.</p>
+    </footer>
+</body>
+
+
+</html>
+<html>
+<head>
+<title>Text Posts</title>
+<script src="posts.js" defer></script>
+</head>
+
+<body>
+
+<h1>Post Something</h1>
+
+<textarea id="postInput" rows="4" cols="50" placeholder="Write your post..."></textarea>
+<br><br>
+
+<button onclick="submitPost()">Submit Post</button>
+
+<h2>Posts</h2>
+
+<div id="postsContainer"></div>
+
+</body>
+</html>
